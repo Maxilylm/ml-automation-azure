@@ -1,0 +1,10 @@
+{
+  "name": "ml-automation-azure",
+  "version": "0.1.0",
+  "description": "Azure ML platform extension for ml-automation. Azure ML training, Synapse Analytics, Azure Blob Storage, Azure Functions deployment, and Azure ML infrastructure.",
+  "author": { "name": "Maximo Lorenzo y Losada" },
+  "repository": "https://github.com/Maxilylm/ml-automation-azure",
+  "license": "MIT",
+  "keywords": ["azure", "azure-ml", "synapse", "azure-blob", "azure-functions", "azure-databricks", "ml-automation-extension"],
+  "dependencies": ["ml-automation-core"]
+}
