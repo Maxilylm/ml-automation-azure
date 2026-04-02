@@ -2,7 +2,7 @@
 name: azure-connect
 description: "Configure Azure credentials and verify connectivity to Azure ML workspace, storage, and Key Vault. Supports CLI, service principal, and managed identity authentication."
 aliases: [azure login, azure auth, azure credentials, connect azure]
-extends: ml-automation
+extends: spark
 user_invocable: true
 ---
 

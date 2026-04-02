@@ -2,7 +2,7 @@
 name: azure-data
 description: "Manage Azure Blob/Data Lake storage operations. Upload, download, list, catalog, and profile data assets with schema inference."
 aliases: [azure storage, azure blob, data lake, azure upload, azure download]
-extends: ml-automation
+extends: spark
 user_invocable: true
 ---
 

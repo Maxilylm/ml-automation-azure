@@ -2,7 +2,7 @@
 name: azure-train
 description: "Train models on Azure ML compute. Supports AutoML, custom training scripts, and hyperparameter sweep jobs with Bayesian optimization."
 aliases: [azure training, azure automl, azure sweep, azure ml train]
-extends: ml-automation
+extends: spark
 user_invocable: true
 ---
 

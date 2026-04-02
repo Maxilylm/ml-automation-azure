@@ -4,7 +4,7 @@ description: "Azure ML workspace management, training jobs, pipelines, model reg
 model: sonnet
 color: "#0078D4"
 tools: [Read, Write, Bash(*), Glob, Grep]
-extends: ml-automation
+extends: spark
 routing_keywords: [azure ml, azure machine learning, azure training, azure endpoint, azure pipeline, azure model registry, azureml]
 hooks_into:
   - before-deploy

@@ -1,4 +1,4 @@
-# ml-automation-azure
+# spark-azure
 
 Azure ML platform extension for [ml-automation](https://github.com/Maxilylm/ml-automation-core).
 
@@ -12,7 +12,7 @@ Azure ML platform extension for [ml-automation](https://github.com/Maxilylm/ml-a
 ## Installation
 
 ```bash
-claude plugin add /path/to/ml-automation-azure
+claude plugin add /path/to/spark-azure
 ```
 
 ## What's Included

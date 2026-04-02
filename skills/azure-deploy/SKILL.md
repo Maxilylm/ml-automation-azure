@@ -2,7 +2,7 @@
 name: azure-deploy
 description: "Deploy ML models to Azure ML managed endpoints, Azure Functions, ACI, or AKS. Includes scoring script generation and smoke testing."
 aliases: [azure deployment, azure endpoint, azure serve, azure publish model]
-extends: ml-automation
+extends: spark
 user_invocable: true
 ---
 

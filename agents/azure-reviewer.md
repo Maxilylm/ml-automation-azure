@@ -4,7 +4,7 @@ description: "Review Azure ML configurations for cost optimization, security bes
 model: sonnet
 color: "#005BA1"
 tools: [Read, Write, Bash(*), Glob, Grep]
-extends: ml-automation
+extends: spark
 routing_keywords: [azure review, azure cost, azure security, azure iam, azure best practices, azure rbac]
 hooks_into:
   - after-evaluation

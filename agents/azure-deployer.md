@@ -4,7 +4,7 @@ description: "Deploy ML models to Azure ML managed endpoints, Azure Functions, a
 model: sonnet
 color: "#50E6FF"
 tools: [Read, Write, Bash(*), Glob, Grep]
-extends: ml-automation
+extends: spark
 routing_keywords: [azure deploy, azure endpoint, azure functions, azure container, aci, aks, azure serving]
 ---
 

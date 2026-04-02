@@ -2,7 +2,7 @@
 name: azure-synapse
 description: "Generate and execute Synapse Analytics SQL queries and Spark jobs. Includes query optimization, result profiling, and table creation."
 aliases: [synapse query, synapse sql, synapse spark, azure analytics]
-extends: ml-automation
+extends: spark
 user_invocable: true
 ---
 

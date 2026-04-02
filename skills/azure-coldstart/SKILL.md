@@ -2,7 +2,7 @@
 name: azure-coldstart
 description: "Full Azure ML workflow from data upload to training to deployment. Upload to Blob, train on Azure ML compute, register model, deploy to managed endpoint."
 aliases: [azure workflow, azure end to end, azure ml pipeline, azure full pipeline]
-extends: ml-automation
+extends: spark
 user_invocable: true
 ---
 

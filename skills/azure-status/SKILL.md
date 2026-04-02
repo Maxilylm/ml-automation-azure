@@ -2,7 +2,7 @@
 name: azure-status
 description: "Check Azure resource status: ML endpoints, training jobs, compute targets, Synapse pools, storage, and cost summary with optimization recommendations."
 aliases: [azure resources, azure check, azure costs, azure dashboard, azure monitor]
-extends: ml-automation
+extends: spark
 user_invocable: true
 ---
 
