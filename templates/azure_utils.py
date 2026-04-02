@@ -7,11 +7,10 @@ in the same directory (copied via Stage 0 of Azure commands).
 
 import os
 import json
-import re
 from pathlib import Path
-from typing import List, Dict, Optional, Any
+from typing import Dict, List, Optional
 
-from ml_utils import save_agent_report, load_agent_report
+from ml_utils import save_agent_report
 
 
 # --- Relevance Detection ---
@@ -40,16 +39,6 @@ AZURE_ENV_VARS = [
     "AZURE_ML_WORKSPACE",
     "AZURE_RESOURCE_GROUP",
     "SYNAPSE_ENDPOINT",
-]
-
-AZURE_CONFIG_PATTERNS = [
-    r"Microsoft\.MachineLearningServices",
-    r"Microsoft\.Storage",
-    r"Microsoft\.Synapse",
-    r"azurerm_",
-    r"subscription_id",
-    r"resource_group",
-    r"workspace_name",
 ]
 
 
