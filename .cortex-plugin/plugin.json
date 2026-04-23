@@ -1,0 +1,27 @@
+{
+  "name": "spark-azure",
+  "version": "0.2.0",
+  "description": "Azure ML platform extension for spark. Azure ML training, Synapse Analytics, Azure Blob Storage, Azure Functions deployment, and Azure ML infrastructure.",
+  "author": {
+    "name": "Maximo Lorenzo y Losada"
+  },
+  "repository": "https://github.com/Maxilylm/ml-automation-azure",
+  "license": "MIT",
+  "keywords": [
+    "azure",
+    "azure-ml",
+    "synapse",
+    "azure-blob",
+    "azure-functions",
+    "azure-databricks",
+    "spark-extension",
+    "cortex-code"
+  ],
+  "dependencies": ["spark-core"],
+  "cortex": {
+    "agents_dir": "agents",
+    "skills_dir": "skills",
+    "commands_dir": "commands",
+    "hooks_dir": "hooks"
+  }
+}
