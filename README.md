@@ -19,12 +19,12 @@ claude plugin add /path/to/spark-azure
 
 ### Agents
 
-| Agent | Purpose | Hooks Into |
-|---|---|---|
-| `azure-ml-engineer` | Azure ML workspace, training jobs, pipelines, model registry, managed endpoints | `before-deploy` |
-| `azure-data-engineer` | Synapse Analytics, Azure Blob/Data Lake, Azure Data Factory pipelines | `after-init` |
-| `azure-deployer` | Deploy to Azure ML managed endpoints, Azure Functions, ACI/AKS | *(direct invocation)* |
-| `azure-reviewer` | Review Azure configurations for cost, security, best practices | `after-evaluation` |
+| Agent | Purpose |
+|---|---|
+| `azure-ml-engineer` | Azure ML workspace, training jobs, pipelines, model registry, managed endpoints |
+| `azure-data-engineer` | Synapse Analytics, Azure Blob/Data Lake, Azure Data Factory pipelines |
+| `azure-deployer` | Deploy to Azure ML managed endpoints, Azure Functions, ACI/AKS |
+| `azure-reviewer` | Review Azure configurations for cost, security, best practices |
 
 ### Commands
 

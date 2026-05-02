@@ -6,8 +6,6 @@ color: "#00BCF2"
 tools: [Read, Write, Bash(*), Glob, Grep]
 extends: spark
 routing_keywords: [synapse, azure data, azure blob, data lake, azure data factory, azure sql, azure storage]
-hooks_into:
-  - after-init
 ---
 
 # Azure Data Engineer
