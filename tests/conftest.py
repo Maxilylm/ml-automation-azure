@@ -13,7 +13,7 @@ def mock_llm_response() -> dict:
     """
     return {
         "id": "chatcmpl-test-12345",
-        "model": "gpt-4",
+        "model": "claude-opus-4-7",
         "choices": [
             {
                 "message": {
