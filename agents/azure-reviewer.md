@@ -6,8 +6,6 @@ color: "#005BA1"
 tools: [Read, Write, Bash(*), Glob, Grep]
 extends: spark
 routing_keywords: [azure review, azure cost, azure security, azure iam, azure best practices, azure rbac]
-hooks_into:
-  - after-evaluation
 ---
 
 # Azure Reviewer
